@@ -1,2 +1,2 @@
-Introduction: 
-MDX LOCO is an open source project by Middlesex University. MDX LOCO uses an open source 6DOF Motion Platform. The project is developed to feel and experience the virtual reality. 
+# **Introduction:** 
+MDX LOCO is an open source project by Middlesex University. MDX LOCO uses an open source 6DOF Motion Platform. The project is developed to feel and experience the virtual reality. MDX LOCO made roller-coaster simulator using VR-Goggles and presented it in The Skills Show in 2015. The project is open source and working on new virtual designs.  
